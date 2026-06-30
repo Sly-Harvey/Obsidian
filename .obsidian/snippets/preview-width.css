@@ -1,0 +1,60 @@
+/*
+.markdown-source-view,
+.markdown-preview-view .markdown-preview-sizer {
+    max-width: 1100px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+*/
+
+/*
+.markdown-source-view,
+.markdown-preview-view,
+body {
+    --max-width: 100%;
+    --file-line-width: 1100px;
+    --line-width: 1100px;
+    --line-width-wide: 1100px;
+    --line-width-normal: 1100px;
+}
+*/
+
+/* Remove hover/pointer lines later if you want tablets included */
+@media screen and (min-width: 1024px) {
+    .markdown-source-view,
+    .markdown-preview-view,
+    body {
+        --max-width: 100%;
+        --file-line-width: 1100px;
+        --line-width: 1100px;
+    }
+
+
+    /* ========================== minimal theme support ============================= */
+
+    body.minimal-theme .markdown-preview-view .markdown-preview-sizer {
+    width: var(--line-width) !important;
+    max-width: var(--line-width) !important;
+    margin-left: auto;
+    margin-right: auto;
+    }
+    body.minimal-theme .markdown-source-view.mod-cm6 .cm-sizer {
+    width: var(--line-width) !important;
+    max-width: var(--line-width) !important;
+    margin-left: auto;
+    margin-right: auto;
+    }
+
+    /* Embeds: make the embedded note use the full available width of the embed container */
+    body.minimal-theme .internal-embed .markdown-preview-sizer,
+    body.minimal-theme .internal-embed .cm-sizer {
+    width: 100% !important;
+    max-width: 100% !important;
+    }
+    /* If anything inside embeds is being visually clipped */
+    body.minimal-theme .internal-embed,
+    body.minimal-theme .internal-embed .markdown-embed-content {
+    overflow: visible !important;
+    }
+}

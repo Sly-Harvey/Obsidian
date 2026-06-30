@@ -1,0 +1,121 @@
+formulas:
+  Day: date(created).format("ddd DD MMM HH:mm")
+properties:
+  file.name:
+    displayName: Name
+  note.categories:
+    displayName: Categories
+  note.created:
+    displayName: Created
+  note.tags:
+    displayName: Tags
+views:
+  - type: table
+    name: Notes this day
+    filters:
+      and:
+        - '!file.tags.contains("journal/daily")'
+        - '!file.tags.contains("journal/monthly")'
+        - file.name != this.file.name
+        - '!file.tags.contains("journal/weeklyy")'
+        - '!file.tags.contains("journal/yearly")'
+        - or:
+            - file.name.contains(this.file.name)
+            - created.toString().contains(this.file.name)
+            - start.toString().contains(this.file.name)
+            - end.toString().contains(this.file.name)
+            - file.links.contains(this.file)
+    order:
+      - file.name
+    sort:
+      - property: tags
+        direction: ASC
+      - property: created
+        direction: DESC
+      - property: file.name
+        direction: ASC
+      - property: categories
+        direction: ASC
+    columnSize:
+      file.name: 262
+  - type: cards
+    name: Notes this day media
+    filters:
+      and:
+        - '!file.tags.contains("journal/daily")'
+        - '!file.tags.contains("journal/monthly")'
+        - file.name != this.file.name
+        - file.hasProperty("thumbnail")
+        - '!file.tags.contains("journal/weekly")'
+        - '!file.tags.contains("journal/yearly")'
+        - or:
+            - file.name.contains(this.file.name)
+            - created.toString().contains(this.file.name)
+            - start.toString().contains(this.file.name)
+            - end.toString().contains(this.file.name)
+            - file.links.contains(this.file)
+    order:
+      - file.name
+      - reviewed
+      - tags
+    sort:
+      - property: tags
+        direction: ASC
+      - property: created
+        direction: DESC
+      - property: file.name
+        direction: ASC
+      - property: categories
+        direction: ASC
+    columnSize:
+      file.name: 287
+      note.created: 128
+      note.categories: 119
+    cardSize: 210
+    imageAspectRatio: 0.55
+    imageFit: contain
+    image: note.thumbnail
+  - type: table
+    name: Notes this month
+    filters:
+      and:
+        - '!file.tags.contains("journal/daily")'
+        - '!file.tags.contains("journal/monthly")'
+        - file.name != this.file.name
+        - '!file.tags.contains("journal/weekly")'
+        - or:
+            - file.name.contains(this.file.name)
+            - created.toString().contains(this.file.name)
+            - start.toString().contains(this.file.name)
+            - end.toString().contains(this.file.name)
+            - file.links.contains(this.file)
+    order:
+      - file.name
+      - categories
+      - created
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: created
+        direction: DESC
+  - type: table
+    name: Notes this year
+    filters:
+      and:
+        - '!file.tags.contains("journal/daily")'
+        - '!file.tags.contains("journal/monthly")'
+        - file.name != this.file.name
+        - '!file.tags.contains("journal/yearly")'
+        - or:
+            - file.name.contains(this.file.name)
+            - created.toString().contains(this.file.name)
+            - start.toString().contains(this.file.name)
+            - end.toString().contains(this.file.name)
+            - file.links.contains(this.file)
+    order:
+      - file.name
+      - categories
+      - created
+    sort:
+      - property: created
+        direction: ASC

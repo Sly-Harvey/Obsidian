@@ -1,0 +1,24 @@
+{
+  "cssTheme": "AnuPpuccin",
+  "monospaceFontFamily": "FiraCode Nerd Font,JetBrains Mono",
+  "interfaceFontFamily": "Lexend",
+  "textFontFamily": "Lexend,Lora,SN Pro,Comic Relief",
+  "translucency": false,
+  "nativeMenus": false,
+  "baseFontSize": 16,
+  "showViewHeader": true,
+  "theme": "system",
+  "enabledCssSnippets": [
+    "JetBrainsMono-Regular",
+    "FireCodeNerdFont-Regular",
+    "Lexend-Regular",
+    "preview-width",
+    "AceColoured",
+    "Callouts-Columns",
+    "Coloured-Numbers",
+    "Coloured-Folders",
+    "Callouts",
+    "Bases-no-header",
+    "empty-note-logo"
+  ]
+}

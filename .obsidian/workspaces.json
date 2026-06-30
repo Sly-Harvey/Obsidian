@@ -1,0 +1,237 @@
+{
+  "workspaces": {
+    "Main": {
+      "main": {
+        "id": "d360759eb48cd9d0",
+        "type": "split",
+        "children": [
+          {
+            "id": "28bd20e8cd5ffeed",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "ef0054215dfc4b1a",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Home Base.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "Home Base"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "bdfaef961a6172ed",
+        "type": "split",
+        "children": [
+          {
+            "id": "3a0e53becec10d37",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "0b094d483e5c10ca",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": true
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "f1258cb513a3d4d1",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "[\"Created\"]",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "0823d4706ce5efa3",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300.5
+      },
+      "right": {
+        "id": "ffb762bb790c0f42",
+        "type": "split",
+        "children": [
+          {
+            "id": "1c1261513cc7b911",
+            "type": "tabs",
+            "dimension": 64.5895153313551,
+            "children": [
+              {
+                "id": "5e4dd89b5bd369bd",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "Home Base.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks for Home Base"
+                }
+              },
+              {
+                "id": "44f6cce66c4f2a03",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "Atlas/_000 MOC Home.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links from _000 MOC Home"
+                }
+              },
+              {
+                "id": "c26844fd69832b81",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "7bf2f3efd63e964a",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              }
+            ],
+            "currentTab": 3
+          },
+          {
+            "id": "055a4b2cf8b1f567",
+            "type": "tabs",
+            "dimension": 35.410484668644905,
+            "children": [
+              {
+                "id": "a1d40f16b32632dc",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              },
+              {
+                "id": "00cd4f40a39d8c23",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "Home Base.md",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline of Home Base"
+                }
+              }
+            ],
+            "currentTab": 1
+          }
+        ],
+        "direction": "horizontal",
+        "width": 297.5
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "templates:Insert template": false,
+          "audio-recorder:Start/stop recording": false,
+          "workspaces:Manage workspace layouts": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "daily-notes:Open today's daily note": false,
+          "command-palette:Open command palette": false,
+          "bases:Create new base": false,
+          "obsidian-git:Open Git source control": false,
+          "omnisearch:Omnisearch": false,
+          "janitor:Janitor: scan vault": false,
+          "meld-encrypt:New encrypted note": false,
+          "meld-encrypt:Lock and Close all open encrypted notes": false,
+          "meld-encrypt:Convert to or from an Encrypted note": false,
+          "meld-encrypt:Encrypt Selection": false,
+          "meld-encrypt:Decrypt at Cursor": false,
+          "callout-manager:Insert Callout": false,
+          "periodic-notes:Open today": false,
+          "templater-obsidian:Templater": false
+        }
+      },
+      "active": "c26844fd69832b81",
+      "mtime": "2026-02-01T08:04:06+00:00"
+    }
+  },
+  "active": "Main"
+}

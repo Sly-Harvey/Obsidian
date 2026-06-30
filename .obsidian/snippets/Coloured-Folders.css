@@ -1,0 +1,402 @@
+:root {
+  /* ================================ Top Level Colors ================================ */
+  --home: #de809b;               /* Default Prefix: Home */
+  --inbox: #e8862b;              /* Default Prefix: + */
+  --knowledge: #4fa4ea;          /* Default Prefix: Atlas */
+  --timeline: #9375f0;           /* Default Prefix: Calendar */
+  --projects: #42b558;           /* Default Prefix: Efforts */
+  --extras: #818992;             /* Default Prefix: x */
+
+  --default-text-color: #d0d0d0;
+  --highlight: #fff;
+  --shadow: #0b0c2c;
+
+  --nav-item-weight-hover: bold;
+}
+
+/* Light Theme Specific Properties */
+.theme-light {
+  --contrast-color: var(--shadow);
+  --default-text-color: var(--shadow);
+  --bg-contrast-amount: 70%;
+  --fg-contrast-amount: 30%;
+  --medium-contrast-amount: 60%;
+  --active-contrast-amount: 30%;
+
+  /* Darker Versions of Bright Colors for Light Theme */
+  --yellow: color-mix(in srgb, #ffd85e 90%, var(--shadow));
+  --lime: color-mix(in srgb, #97e768 90%, var(--shadow));
+  --mint: color-mix(in srgb, #52eea3 85%, var(--shadow));
+  --cyan: color-mix(in srgb, #51e1e9 85%, var(--shadow));
+  --cool-cyan: color-mix(in srgb, #43cfea 85%, var(--shadow));
+  --light-blue: color-mix(in srgb, #54b6f8 90%, var(--shadow));
+}
+
+/* Dark Theme Specific Properties */
+.theme-dark {
+  --contrast-color: var(--highlight);
+  --bg-contrast-amount: 15%;
+  --fg-contrast-amount: 40%;
+  --medium-contrast-amount: 20%;
+  --active-contrast-amount: 10%;
+}
+
+/* All Folder Titles */
+.nav-folder-title {
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Narrower Padding on Desktop*/
+@media only screen and (min-width: 768px) {
+  .nav-file-title,
+  .nav-folder-title {
+    /* padding: 3px 5px 2px 4px !important; */
+    padding-top: 3px !important;
+    padding-right: 5px !important;
+    padding-bottom: 2px !important;
+    padding-left: 15px;
+  }
+}
+
+/* Make lines brighter */
+/*
+hr {
+  border: none;
+  height: 3px;
+  background-color: #de809b;
+  margin: 1.5rem 0;
+}
+*/
+
+/* ========================== +ACEx Title Prefixes ============================= */
+/* ------------------------------- Inbox Prefix -------------------------------- */
+.nav-folder-title[data-path^="Inbox"] {
+  color: var(--inbox);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--inbox) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--inbox) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--inbox) 40%,
+    transparent
+  );
+  --nav-collapse-icon-color: color-mix(in srgb, var(--inbox) 60%, transparent);
+}
+.nav-folder-title[data-path^="Inbox"]:hover {
+  --nav-collapse-icon-color: color-mix(
+    in srgb,
+    var(--inbox) 60%,
+    var(--contrast-color)
+  );
+}
+.tree-item-children .nav-folder:has(.nav-folder-title[data-path^="Inbox"]) {
+  --nav-indentation-guide-color: color-mix(
+    in srgb,
+    var(--inbox) var(--medium-contrast-amount),
+    transparent
+  );
+}
+.tree-item-children
+  .nav-folder:has(.nav-folder-title[data-path^="Inbox"])
+  .nav-file-title {
+  color: color-mix(
+    in srgb,
+    var(--inbox) var(--medium-contrast-amount),
+    var(--default-text-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    color-mix(in srgb, var(--inbox) 50%, var(--highlight))
+      var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--inbox) 40%,
+    transparent
+  );
+  --nav-item-background-active: color-mix(
+    in srgb,
+    var(--inbox) var(--active-contrast-amount),
+    transparent
+  );
+}
+
+/* ------------------------------- Atlas Prefix -------------------------------- */
+.nav-folder-title[data-path^="Knowledge"] {
+  color: var(--knowledge);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--knowledge) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--knowledge) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--knowledge) 40%,
+    transparent
+  );
+  --nav-collapse-icon-color: color-mix(in srgb, var(--knowledge) 60%, transparent);
+}
+.nav-folder-title[data-path^="Knowledge"]:hover {
+  --nav-collapse-icon-color: color-mix(
+    in srgb,
+    var(--knowledge) 60%,
+    var(--contrast-color)
+  );
+}
+.tree-item-children .nav-folder:has(.nav-folder-title[data-path^="Knowledge"]) {
+  --nav-indentation-guide-color: color-mix(
+    in srgb,
+    var(--knowledge) var(--medium-contrast-amount),
+    transparent
+  );
+}
+.tree-item-children
+  .nav-folder:has(.nav-folder-title[data-path^="Knowledge"])
+  .nav-file-title {
+  color: color-mix(
+    in srgb,
+    var(--knowledge) var(--medium-contrast-amount),
+    var(--default-text-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    color-mix(in srgb, var(--knowledge) 50%, var(--highlight))
+      var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--knowledge) 40%,
+    transparent
+  );
+  --nav-item-background-active: color-mix(
+    in srgb,
+    var(--knowledge) var(--active-contrast-amount),
+    transparent
+  );
+}
+
+/* ------------------------------- Calendar Prefix -------------------------------- */
+.nav-folder-title[data-path^="Logbook"] {
+  color: var(--timeline);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--timeline) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--timeline) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--timeline) 40%,
+    transparent
+  );
+  --nav-collapse-icon-color: color-mix(in srgb, var(--timeline) 60%, transparent);
+}
+.nav-folder-title[data-path^="Logbook"]:hover {
+  --nav-collapse-icon-color: color-mix(
+    in srgb,
+    var(--timeline) 60%,
+    var(--contrast-color)
+  );
+}
+.tree-item-children .nav-folder:has(.nav-folder-title[data-path^="Logbook"]) {
+  --nav-indentation-guide-color: color-mix(
+    in srgb,
+    var(--timeline) var(--medium-contrast-amount),
+    transparent
+  );
+}
+.tree-item-children
+  .nav-folder:has(.nav-folder-title[data-path^="Logbook"])
+  .nav-file-title {
+  color: color-mix(
+    in srgb,
+    var(--timeline) var(--medium-contrast-amount),
+    var(--default-text-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    color-mix(in srgb, var(--timeline) 50%, var(--highlight))
+      var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--timeline) 40%,
+    transparent
+  );
+  --nav-item-background-active: color-mix(
+    in srgb,
+    var(--timeline) var(--active-contrast-amount),
+    transparent
+  );
+}
+
+/* ------------------------------- Efforts Prefix -------------------------------- */
+.nav-folder-title[data-path^="Projects"] {
+  color: var(--projects);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--projects) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--projects) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--projects) 40%,
+    transparent
+  );
+  --nav-collapse-icon-color: color-mix(in srgb, var(--projects) 60%, transparent);
+}
+.nav-folder-title[data-path^="Projects"]:hover {
+  --nav-collapse-icon-color: color-mix(
+    in srgb,
+    var(--projects) 60%,
+    var(--contrast-color)
+  );
+}
+.tree-item-children .nav-folder:has(.nav-folder-title[data-path^="Projects"]) {
+  --nav-indentation-guide-color: color-mix(
+    in srgb,
+    var(--projects) var(--medium-contrast-amount),
+    transparent
+  );
+}
+.tree-item-children
+  .nav-folder:has(.nav-folder-title[data-path^="Projects"])
+  .nav-file-title {
+  color: color-mix(
+    in srgb,
+    var(--projects) var(--medium-contrast-amount),
+    var(--default-text-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    color-mix(in srgb, var(--projects) 50%, var(--highlight))
+      var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--projects) 40%,
+    transparent
+  );
+  --nav-item-background-active: color-mix(
+    in srgb,
+    var(--projects) var(--active-contrast-amount),
+    transparent
+  );
+}
+
+/* ------------------------------- Extras Prefix -------------------------------- */
+.nav-folder-title[data-path^="System"] {
+  color: var(--extras);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--extras) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--extras) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--extras) 40%,
+    transparent
+  );
+  --nav-collapse-icon-color: color-mix(in srgb, var(--extras) 60%, transparent);
+}
+.nav-folder-title[data-path^="System"]:hover {
+  --nav-collapse-icon-color: color-mix(
+    in srgb,
+    var(--extras) 60%,
+    var(--contrast-color)
+  );
+}
+.tree-item-children .nav-folder:has(.nav-folder-title[data-path^="System"]) {
+  --nav-indentation-guide-color: color-mix(
+    in srgb,
+    var(--extras) var(--medium-contrast-amount),
+    transparent
+  );
+}
+.tree-item-children
+  .nav-folder:has(.nav-folder-title[data-path^="System"])
+  .nav-file-title {
+  color: color-mix(
+    in srgb,
+    var(--extras) var(--medium-contrast-amount),
+    var(--default-text-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    color-mix(in srgb, var(--extras) 50%, var(--highlight))
+      var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--extras) 40%,
+    transparent
+  );
+  --nav-item-background-active: color-mix(
+    in srgb,
+    var(--extras) var(--active-contrast-amount),
+    transparent
+  );
+}
+
+/* ------------------------------- Home Prefix -------------------------------- */
+.nav-file-title[data-path^="Dashboard"],
+.nav-file-title[data-path^="Home"] {
+  font-weight: bold;
+  border-radius: 5px;
+  color: var(--home);
+  --nav-item-color-hover: color-mix(
+    in srgb,
+    var(--home) var(--fg-contrast-amount),
+    var(--contrast-color)
+  );
+  --nav-item-background-hover: color-mix(
+    in srgb,
+    var(--home) var(--bg-contrast-amount),
+    transparent
+  );
+  --background-modifier-border-focus: color-mix(
+    in srgb,
+    var(--home) 40%,
+    transparent
+  );
+}
+.nav-file-title[data-path^="Dashboard"]:hover,
+.nav-file-title[data-path^="Home"]:hover {
+  --nav-collapse-icon-color: color-mix(
+    in srgb,
+    var(--home) 60%,
+    var(--contrast-color)
+  );
+}

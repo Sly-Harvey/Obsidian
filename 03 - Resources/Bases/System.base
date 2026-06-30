@@ -1,0 +1,74 @@
+formulas:
+  Embeds: if(file.embeds[0].containsAny("jpg","gif","webp","jpeg","avif"), file.embeds[0])
+properties:
+  formula.Test:
+    displayName: Image
+views:
+  - type: table
+    name: System
+    filters:
+      and:
+        - file.folder.startsWith("99 - System")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - formula.Test
+    columnSize:
+      file.name: 297
+  - type: table
+    name: Templates
+    filters:
+      and:
+        - file.folder.startsWith("99 - System/Templates")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+  - type: table
+    name: Templates - layouts
+    filters:
+      and:
+        - file.folder.startsWith("99 - System/Templates/Home layouts")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: cards
+    name: Attachments
+    filters:
+      and:
+        - file.folder.startsWith("99 - System/Attachments")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+    sort: []
+    columnSize:
+      file.name: 235
+    rowHeight: medium
+    image: file.file
+    imageAspectRatio: 1
+  - type: cards
+    name: Attachments in notes
+    filters:
+      and:
+        - "!formula.Embeds.isEmpty()"
+    order:
+      - file.name
+      - created
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: created
+        direction: DESC
+    columnSize:
+      file.name: 235
+    rowHeight: medium
+    image: formula.Embeds
+    imageAspectRatio: 1

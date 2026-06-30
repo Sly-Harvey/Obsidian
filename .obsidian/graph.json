@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#MOC  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "tag:#journal  ",
+      "color": {
+        "a": 1,
+        "rgb": 2925312
+      }
+    },
+    {
+      "query": "tag:#list  ",
+      "color": {
+        "a": 1,
+        "rgb": 25343
+      }
+    },
+    {
+      "query": "tag:#dev  ",
+      "color": {
+        "a": 1,
+        "rgb": 14570208
+      }
+    },
+    {
+      "query": "path:Atlas/Maps/Bases  ",
+      "color": {
+        "a": 1,
+        "rgb": 8388608
+      }
+    },
+    {
+      "query": "tag:#source  ",
+      "color": {
+        "a": 1,
+        "rgb": 4980991
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.00598958333333,
+  "lineSizeMultiplier": 1.00598958333333,
+  "collapse-forces": true,
+  "centerStrength": 0.5234375,
+  "repelStrength": 10.0520833333333,
+  "linkStrength": 1,
+  "linkDistance": 252,
+  "scale": 0.7095927053840607,
+  "close": true
+}

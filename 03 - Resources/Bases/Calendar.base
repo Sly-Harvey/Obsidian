@@ -1,0 +1,355 @@
+filters:
+  and:
+    - '!file.inFolder("99 - System/Templates")'
+formulas:
+  Day: date(file.ctime).format("ddd DD MMM HH:mm")
+  Week from ctime: link("04 - Calendar/Weekly/" + date(file.ctime).format("YYYY") + "/" + date(file.ctime).format("gggg-[W]ww"), date(file.ctime).format("[W]ww"))
+  Week from title: link("04 - Calendar/Weekly/" + date(file.name).format("YYYY") + "/" + date(file.name).format("gggg-[W]ww"), date(file.name).format("[W]ww"))
+properties:
+  formula.Day:
+    displayName: Date & Time
+  file.name:
+    displayName: File
+  formula.Week from title:
+    displayName: Week
+  formula.Week from ctime:
+    displayName: cWeek
+views:
+  - type: table
+    name: Calendar
+    filters:
+      and:
+        - file.inFolder("04 - Calendar")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - enjoyment
+      - aliases
+      - file.mtime
+      - related
+    sort:
+      - property: file.name
+        direction: DESC
+    columnSize:
+      file.name: 191
+      note.enjoyment: 112
+      file.mtime: 176
+      note.aliases: 296
+  - type: table
+    name: Daily
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Daily")
+    order:
+      - file.name
+      - formula.Week from title
+      - enjoyment
+      - aliases
+    sort:
+      - property: file.name
+        direction: DESC
+    columnSize:
+      file.name: 94
+      note.enjoyment: 117
+      note.aliases: 296
+  - type: table
+    name: Weekly
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Weekly")
+        - file.name != "_Weekly Journal Review"
+    order:
+      - file.name
+      - enjoyment
+      - aliases
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: aliases
+        direction: ASC
+    columnSize:
+      file.name: 91
+      note.enjoyment: 114
+      note.aliases: 296
+  - type: table
+    name: Monthly
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Monthly")
+    order:
+      - file.name
+      - enjoyment
+      - aliases
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: aliases
+        direction: ASC
+    columnSize:
+      file.name: 100
+      note.enjoyment: 114
+      note.aliases: 296
+  - type: table
+    name: Dreams
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Dreams")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - aliases
+      - file.ctime
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 162
+      note.aliases: 411
+  - type: table
+    name: Events
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Events")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - file.tags
+      - file.ctime
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 216
+      file.tags: 336
+      file.mtime: 268
+  - type: table
+    name: Notes this day
+    filters:
+      and:
+        - '!file.tags.contains("journal/daily")'
+        - '!file.tags.contains("journal/monthly")'
+        - file.name != this.file.name
+        - '!file.tags.contains("journal/weekly")'
+        - '!file.tags.contains("journal/yearly")'
+        - or:
+            - file.name.contains(this.file.name)
+            - created.toString().contains(this.file.name)
+            - start.toString().contains(this.file.name)
+            - end.toString().contains(this.file.name)
+            - file.links.contains(this.file)
+    order:
+      - file.name
+    sort:
+      - property: tags
+        direction: ASC
+      - property: created
+        direction: DESC
+      - property: file.name
+        direction: ASC
+      - property: categories
+        direction: ASC
+    columnSize:
+      file.name: 262
+  - type: cards
+    name: Notes this day media
+    filters:
+      and:
+        - '!file.tags.contains("journal/daily")'
+        - '!file.tags.contains("journal/monthly")'
+        - file.name != this.file.name
+        - file.hasProperty("thumbnail")
+        - '!file.tags.contains("journal/weekly")'
+        - '!file.tags.contains("journal/yearly")'
+        - or:
+            - file.name.contains(this.file.name)
+            - created.toString().contains(this.file.name)
+            - start.toString().contains(this.file.name)
+            - end.toString().contains(this.file.name)
+            - file.links.contains(this.file)
+    order:
+      - file.name
+      - reviewed
+      - tags
+    sort:
+      - property: tags
+        direction: ASC
+      - property: created
+        direction: DESC
+      - property: file.name
+        direction: ASC
+      - property: categories
+        direction: ASC
+    columnSize:
+      file.name: 287
+      note.created: 128
+      note.categories: 119
+    cardSize: 210
+    imageAspectRatio: 0.55
+    imageFit: contain
+    image: note.thumbnail
+  - type: table
+    name: Entries this week
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Daily")
+        - date(file.name).format("gggg-[W]ww") == this.file.name
+    order:
+      - file.name
+      - formula.Day Name
+      - enjoyment
+      - aliases
+      - formula.Day
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      formula.Day Name: 99
+      note.enjoyment: 114
+      note.aliases: 296
+  - type: table
+    name: Notes this week
+    filters:
+      and:
+        - date(file.ctime).format("gggg-[W]ww") == this.file.name
+        - not:
+            - file.folder.contains("Calendar")
+    order:
+      - file.name
+      - formula.Day
+      - tags
+    sort:
+      - property: file.ctime
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: aliases
+        direction: ASC
+    columnSize:
+      file.name: 228
+      formula.Day: 142
+  - type: table
+    name: Entries this month
+    filters:
+      or:
+        - and:
+            - file.inFolder("04 - Calendar/Daily")
+            - date(file.name).format("gggg-MM") == this.file.name
+    order:
+      - file.name
+      - formula.Week from title
+      - enjoyment
+      - aliases
+      - formula.Day
+    sort:
+      - property: formula.Week from title
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: aliases
+        direction: DESC
+    columnSize:
+      file.name: 98
+      note.enjoyment: 114
+      note.aliases: 296
+      formula.Day: 144
+  - type: table
+    name: Notes this month
+    filters:
+      and:
+        - date(file.ctime).format("gggg-MM") == this.file.name
+        - not:
+            - file.folder.contains("Calendar")
+    order:
+      - file.name
+      - formula.Day
+      - aliases
+    sort:
+      - property: file.ctime
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: aliases
+        direction: ASC
+    columnSize:
+      file.name: 231
+      formula.Day: 142
+      note.tags: 158
+      note.aliases: 296
+  - type: table
+    name: Weeks this year
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Weekly")
+        - file.name.contains(this.file.name)
+    order:
+      - file.name
+      - enjoyment
+      - aliases
+      - formula.Day
+    sort:
+      - property: formula.Week from title
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 94
+      formula.Day Name: 96
+      note.enjoyment: 114
+      note.aliases: 296
+      formula.Day: 144
+  - type: table
+    name: Notes this year
+    filters:
+      and:
+        - date(file.ctime).format("YYYY") == this.file.name
+        - not:
+            - file.folder.containsAny("Calendar", "99 - System", "Attachments", "Archive")
+    groupBy:
+      property: formula.Week from ctime
+      direction: ASC
+    order:
+      - file.name
+      - formula.Day
+      - tags
+    sort:
+      - property: formula.Week from ctime
+        direction: ASC
+      - property: file.ctime
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: aliases
+        direction: ASC
+    columnSize:
+      file.name: 245
+      formula.Day: 142
+  - type: table
+    name: Days this year
+    filters:
+      and:
+        - file.inFolder("04 - Calendar/Daily")
+        - file.name.contains(this.file.name)
+    order:
+      - file.name
+      - formula.Week from title
+      - enjoyment
+      - aliases
+      - formula.Day
+    sort:
+      - property: formula.Week from title
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 94
+      formula.Day Name: 96
+      note.enjoyment: 114
+      note.aliases: 296
+      formula.Day: 144

@@ -1,0 +1,21 @@
+.trash
+.DS_Store
+*.sync-conflict*
+
+*.md
+*.canvas
+*.mdenc
+
+bookmarks.json
+
+!*.base
+!99 - System/**
+!PLACEHOLDER
+!Home.md
+!Agenda.md
+
+*.png
+*.jpg
+*.webp
+*.jxl
+*.jpeg

@@ -1,0 +1,66 @@
+{
+  "confirmDeletion": false,
+  "showAddCommand": false,
+  "debug": false,
+  "editorMenu": [],
+  "fileMenu": [],
+  "leftRibbon": [
+    {
+      "id": "quickadd:choice:8f751014-8876-4cd8-8da2-8a585eea8a9d",
+      "icon": "lucide-list-todo",
+      "name": "Add Task",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:67a0baa8-4167-4639-85ea-4199a638b273",
+      "icon": "calendar-day",
+      "name": "Daily Note",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:c305f042-f4a0-4855-94a0-bff5ea0f5b02",
+      "icon": "lucide-logs",
+      "name": "Add Log Entry",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:cbfd8404-1477-49a1-a0a3-b39c01bb0205",
+      "icon": "calendar-week",
+      "name": "Weekly Note",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:58f111ff-dbfc-47d6-9148-86ad22e65128",
+      "icon": "calendar-month",
+      "name": "Monthly Note",
+      "mode": "any"
+    },
+    {
+      "id": "quickadd:choice:ee1f587f-6d26-42e2-a362-e68ba3e68a38",
+      "icon": "calendar-year",
+      "name": "Yearly Note",
+      "mode": "any"
+    }
+  ],
+  "rightRibbon": [],
+  "titleBar": [],
+  "statusBar": [],
+  "pageHeader": [],
+  "macros": [],
+  "explorer": [],
+  "hide": {
+    "statusbar": [],
+    "leftRibbon": []
+  },
+  "spacing": "4",
+  "advancedToolbar": {
+    "rowHeight": 48,
+    "rowCount": 1,
+    "spacing": 0,
+    "buttonWidth": 40,
+    "columnLayout": false,
+    "mappedIcons": [],
+    "tooltips": false,
+    "heightOffset": 0
+  }
+}

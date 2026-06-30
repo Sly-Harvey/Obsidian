@@ -1,0 +1,77 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "99 - System/Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "00 - Inbox",
+      "template": "99 - System/Templates/Resource Note Template.md"
+    },
+    {
+      "folder": "01 - Projects",
+      "template": "99 - System/Templates/Active Project Note Template.md"
+    },
+    {
+      "folder": "02 - Areas",
+      "template": "99 - System/Templates/Area Project Note Template.md"
+    },
+    {
+      "folder": "03 - Resources",
+      "template": "99 - System/Templates/Resource Note Template.md"
+    },
+    {
+      "folder": "04 - Calendar/Dreams",
+      "template": "99 - System/Templates/Dream Note Template.md"
+    },
+    {
+      "folder": "04 - Calendar/Events",
+      "template": "99 - System/Templates/Event Template.md"
+    },
+    {
+      "folder": "04 - Calendar/Daily",
+      "template": "99 - System/Templates/Daily Note Template.md"
+    },
+    {
+      "folder": "04 - Calendar/Weekly",
+      "template": "99 - System/Templates/Weekly Note Template.md"
+    },
+    {
+      "folder": "04 - Calendar/Monthly",
+      "template": "99 - System/Templates/Monthly Note Template.md"
+    },
+    {
+      "folder": "04 - Calendar/Yearly",
+      "template": "99 - System/Templates/Yearly Note Template.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": "Untitled",
+      "template": "x/Templates/Atlas Note Template.md"
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [],
+  "intellisense_render": 1,
+  "ignore_folders_on_creation": [
+    {
+      "folder": ""
+    }
+  ]
+}

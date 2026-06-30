@@ -1,0 +1,214 @@
+.callout[data-callout="map"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: map;
+}
+.callout[data-callout="calendar"] {
+    --callout-color: 148, 70, 248;
+    --callout-icon: calendar-days;
+}
+.callout[data-callout="training"] {
+    --callout-color: 81, 225, 233;
+    --callout-icon: dumbbell;
+}
+.callout[data-callout="rocket"] {
+    --callout-color: 67, 124, 243;
+    /* --callout-color: 34, 184, 207; */
+    --callout-icon: rocket;
+}
+.callout[data-callout="activity"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: activity;
+}
+.callout[data-callout="joystick"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: joystick;
+}
+.callout[data-callout="milestone"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: milestone;
+}
+.callout[data-callout="industry"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: building-2;
+}
+.callout[data-callout="network"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: network;
+}
+
+/* Used for Areas */
+.callout[data-callout="orbit"] {
+    --callout-color: 84, 182, 248;
+    --callout-icon: orbit;
+}
+
+/* Incognito*/
+.callout[data-callout="venetian"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: venetian-mask;
+}
+
+.callout[data-callout="play"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: gamepad-2;
+}
+.callout[data-callout="gamepad"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: gamepad;
+}
+.callout[data-callout="camera"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: camera;
+}
+.callout[data-callout="video"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: clapperboard;
+}
+.callout[data-callout="radar"] {
+    --callout-color: 34, 184, 207;
+    --callout-icon: radar;
+}
+.callout[data-callout="planet"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: globe-2;
+}
+.callout[data-callout="user"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: user;
+}
+.callout[data-callout="book"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: book;
+}
+.callout[data-callout="castle"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: castle;
+}
+.callout[data-callout="compass"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: compass;
+}
+.callout[data-callout="train"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: train;
+}
+.callout[data-callout="tram"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: tram-front;
+}
+.callout[data-callout="connect"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: share-2;
+}
+.callout[data-callout="puzzle"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: puzzle;
+}
+.callout[data-callout="sparkles"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: sparkle;
+}
+.callout[data-callout="sun"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: sun;
+}
+.callout[data-callout="boxes"] {
+    --callout-color: 82, 238, 163;
+    --callout-icon: boxes;
+}
+.callout[data-callout="box"] {
+    --callout-color: 81, 87, 104;
+    --callout-icon: box;
+}
+.callout[data-callout="inbox"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: box;
+}
+.callout[data-callout="command"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: command;
+}
+.callout[data-callout="cross"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: cross;
+}
+.callout[data-callout="hexagon"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: hexagon;
+}
+.callout[data-callout="link"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: link;
+}
+.callout[data-callout="notes"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: file-text;
+}
+.callout[data-callout="script"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: scroll;
+}
+.callout[data-callout="recycle"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: refresh-ccw;
+}
+.callout[data-callout="bike"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: bike;
+}
+.callout[data-callout="contact"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: contact;
+}
+.callout[data-callout="leaf"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: leaf;
+}
+.callout[data-callout="sprout"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: sprout;
+}
+.callout[data-callout="trees"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: trees;
+}
+.callout[data-callout="anchor"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: anchor;
+}
+.callout[data-callout="parking"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: parking-square;
+}
+.callout[data-callout="sailboat"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: sailboat;
+}
+.callout[data-callout="ship"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: ship;
+}
+.callout[data-callout="shipwheel"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: shipwheel;
+}
+.callout[data-callout="snowflake"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: snowflake;
+}
+.callout[data-callout="award"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: award;
+}
+.callout[data-callout="cone"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: traffic-cone;
+}
+.callout[data-callout="fingerprint"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: fingerprint;
+}
+.callout[data-callout="watch"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: watch;
+}

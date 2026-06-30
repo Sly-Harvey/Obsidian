@@ -1,0 +1,33 @@
+:root {
+    /* Where X is the index of the color in the palette */
+    /* The colors 1-6 are already used by Obsidian */
+    --canvas-color-X: 0, 255, 0; /* RGB */
+    --canvas-color-7: 37, 208, 247;
+    --canvas-color-8: 0, 123, 255;
+    --canvas-color-9: 252, 54, 52;
+    --canvas-color-10: 119, 198, 107;
+    --canvas-color-11: 24, 188, 156;
+    --canvas-color-12: 255, 237, 104;
+    --canvas-color-13: 255, 215, 0;
+    --canvas-color-14: 76, 122, 172;
+    --canvas-color-15: 169, 145, 212;
+    --canvas-color-16: 204, 120, 89;
+}
+
+/*
+FC3634 red
+FFD700 dark yellow
+FFED68 light yellow
+18BC9C dark green
+77C66B light green
+007BFF dark blue
+3498DB middle blue
+4C7AAC grey blue
+25D0F7 light blue
+A991D4 purple
+CC7859 brown
+DBDBDB light grey
+2B2F33 middle grey
+1B2631 dark grey
+1C1C1C black
+*/

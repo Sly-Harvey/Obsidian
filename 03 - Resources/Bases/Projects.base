@@ -1,0 +1,113 @@
+views:
+  - type: table
+    name: Projects
+    filters:
+      and:
+        - file.inFolder("01 - Projects")
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - rank
+      - file.mtime
+      - tags
+      - related
+    sort:
+      - property: rank
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+    summaries: {}
+    columnSize:
+      file.name: 229
+      note.status: 92
+      note.rank: 81
+      file.mtime: 165
+      note.tags: 280
+  - type: table
+    name: Active
+    filters:
+      and:
+        - file.inFolder("01 - Projects/Active")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - rank
+      - file.mtime
+      - tags
+      - related
+    sort:
+      - property: rank
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 229
+      note.status: 77
+      note.rank: 81
+      file.mtime: 165
+      note.tags: 280
+  - type: table
+    name: Areas
+    filters:
+      and:
+        - file.inFolder("02 - Areas")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - rank
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+      - property: rank
+        direction: DESC
+    columnSize:
+      file.name: 181
+      note.rank: 80
+  - type: table
+    name: Side Quests
+    filters:
+      and:
+        - file.inFolder("01 - Projects/Side Quests")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.mtime
+        direction: DESC
+      - property: rank
+        direction: DESC
+  - type: table
+    name: Archive
+    filters:
+      and:
+        - file.inFolder("01 - Projects/Archive")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - rank
+      - file.mtime
+      - tags
+      - related
+    sort:
+      - property: rank
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 229
+      note.status: 77
+      note.rank: 81
+      file.mtime: 165
+      note.tags: 280

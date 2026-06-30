@@ -1,0 +1,17 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.tags.contains("obsidian")
+    order:
+      - file.name
+      - rank
+    sort:
+      - property: rank
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 291
+      note.rank: 87

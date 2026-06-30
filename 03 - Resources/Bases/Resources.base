@@ -1,0 +1,210 @@
+views:
+  - type: table
+    name: Resources
+    filters:
+      and:
+        - file.inFolder("03 - Resources")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - file.mtime
+      - file.tags
+      - related
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 275
+      file.mtime: 222
+      file.tags: 184
+  - type: table
+    name: Notes
+    filters:
+      and:
+        - file.inFolder("03 - Resources/Notes")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - file.tags
+      - file.mtime
+      - file.ctime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 288
+      file.tags: 126
+      file.mtime: 182
+      file.ctime: 209
+  - type: table
+    name: Lists
+    filters:
+      and:
+        - file.folder.startsWith("03 - Resources/Notes/Lists")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - rank
+      - file.mtime
+      - file.ctime
+    sort:
+      - property: rank
+        direction: ASC
+    columnSize:
+      file.name: 223
+      note.rank: 82
+      file.mtime: 180
+      file.ctime: 209
+  - type: table
+    name: MOCs
+    filters:
+      and:
+        - file.inFolder("03 - Resources/MOCs")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - up
+      - tags
+    sort:
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 141
+  - type: table
+    name: Bases
+    filters:
+      and:
+        - file.inFolder("03 - Resources/Bases")
+    groupBy:
+      property: file.folder
+      direction: ASC
+  - type: table
+    name: All maps
+    filters:
+      or:
+        - file.inFolder("03 - Resources/MOCs")
+        - file.inFolder("03 - Resources/Bases")
+    groupBy:
+      property: file.folder
+      direction: ASC
+  - type: table
+    name: Sources
+    filters:
+      and:
+        - file.inFolder("03 - Resources/Sources")
+    groupBy:
+      property: file.tags
+      direction: ASC
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 437
+    cardSize: 280
+    indentProperties: false
+    imageAspectRatio: 0.55
+    image: note.thumbnail
+    markers: bullet
+  - type: cards
+    name: Videos
+    filters:
+      and:
+        - file.tags.contains("source/videos")
+        - '!file.folder.startsWith("99 - System")'
+    groupBy:
+      property: reviewed
+      direction: ASC
+    order:
+      - file.name
+      - rank
+    sort:
+      - property: rank
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 312
+    cardSize: 210
+    indentProperties: false
+    imageAspectRatio: 0.55
+    image: note.thumbnail
+    markers: bullet
+  - type: cards
+    name: Films
+    filters:
+      and:
+        - file.inFolder("03 - Resources/Sources/Films")
+        - '!file.folder.startsWith("99 - System")'
+    groupBy:
+      property: watched
+      direction: DESC
+    order:
+      - file.name
+      - personalRating
+    sort:
+      - property: personalRating
+        direction: DESC
+    columnSize:
+      file.name: 312
+    cardSize: 260
+    indentProperties: false
+    imageAspectRatio: 0.55
+    image: note.image
+    markers: bullet
+  - type: cards
+    name: Games
+    filters:
+      and:
+        - file.tags.contains("source/games")
+        - '!file.folder.startsWith("99 - System")'
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - personalRating
+    sort:
+      - property: personalRating
+        direction: DESC
+    columnSize:
+      file.name: 312
+    cardSize: 180
+    indentProperties: false
+    imageAspectRatio: 1.5
+    image: note.image
+    markers: bullet
+    imageFit: contain
+  - type: cards
+    name: Memes
+    filters:
+      and:
+        - file.tags.contains("source/memes")
+        - '!file.folder.startsWith("99 - System")'
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - rank
+    sort:
+      - property: file.mtime
+        direction: DESC
+    columnSize:
+      file.name: 312
+    cardSize: 250
+    indentProperties: false
+    imageAspectRatio: 0.55
+    image: note.thumbnail
+    markers: bullet

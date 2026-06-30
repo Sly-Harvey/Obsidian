@@ -1,0 +1,754 @@
+{
+  "choices": [
+    {
+      "id": "e9a667d8-916c-4c7c-9030-a59ae5812e00",
+      "name": "Create a new note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "99 - System/Templates/Resource Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Inbox"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "b083ddb7-e265-45f8-879b-51acbf48b841",
+      "name": "Move current file to another folder",
+      "type": "Macro",
+      "command": false,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Move current file to another folder",
+        "id": "ce1ec6af-535e-461e-95f4-ae1c4436bfb3",
+        "commands": [
+          {
+            "name": "Move current file to another folder",
+            "type": "Obsidian",
+            "id": "d9ff3954-294b-42ea-97f6-a08a89a8a39b",
+            "commandId": "file-explorer:move-file"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8f751014-8876-4cd8-8da2-8a585eea8a9d",
+      "name": "Task Entry",
+      "type": "Capture",
+      "command": true,
+      "appendLink": false,
+      "captureTo": "04 - Calendar/Daily/{{DATE:YYYY}}/{{DATE:MM}}/{{date}}",
+      "captureToActiveFile": false,
+      "captureToCanvasNodeId": "",
+      "activeFileWritePosition": "cursor",
+      "createFileIfItDoesntExist": {
+        "enabled": true,
+        "createWithTemplate": true,
+        "template": "99 - System/Templates/Daily Note Template.md"
+      },
+      "format": {
+        "enabled": true,
+        "format": "- [ ] {{VALUE:Task name}} {{VALUE:⏫, 🔼, 🔽, ⏬, 🔁}} 📅 {{VDATE:Due date, YYYY-MM-DD}} \\n \\n"
+      },
+      "insertAfter": {
+        "enabled": true,
+        "after": "## Notes",
+        "insertAtEnd": false,
+        "considerSubsections": false,
+        "createIfNotFound": false,
+        "createIfNotFoundLocation": "top",
+        "inline": false,
+        "replaceExisting": false,
+        "blankLineAfterMatchMode": "auto"
+      },
+      "newLineCapture": {
+        "enabled": false,
+        "direction": "below"
+      },
+      "prepend": false,
+      "task": false,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "templater": {
+        "afterCapture": "none"
+      }
+    },
+    {
+      "id": "c305f042-f4a0-4855-94a0-bff5ea0f5b02",
+      "name": "Log Entry",
+      "type": "Capture",
+      "command": true,
+      "appendLink": false,
+      "captureTo": "04 - Calendar/Daily/{{date:YYYY}}/{{date:MM}}/{{date:YYYY-MM-DD}}",
+      "captureToActiveFile": false,
+      "captureToCanvasNodeId": "",
+      "activeFileWritePosition": "cursor",
+      "createFileIfItDoesntExist": {
+        "enabled": true,
+        "createWithTemplate": true,
+        "template": "99 - System/Templates/Daily Note Template.md"
+      },
+      "format": {
+        "enabled": true,
+        "format": "- {{time}}: {{VALUE}} \\n \\n"
+      },
+      "insertAfter": {
+        "enabled": true,
+        "after": "## Notes",
+        "insertAtEnd": false,
+        "considerSubsections": false,
+        "createIfNotFound": false,
+        "createIfNotFoundLocation": "top",
+        "inline": false,
+        "replaceExisting": false,
+        "blankLineAfterMatchMode": "auto"
+      },
+      "newLineCapture": {
+        "enabled": false,
+        "direction": "below"
+      },
+      "prepend": false,
+      "task": false,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "templater": {
+        "afterCapture": "none"
+      },
+      "onePageInput": "never"
+    },
+    {
+      "id": "67a0baa8-4167-4639-85ea-4199a638b273",
+      "name": "Daily Note",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Daily Note",
+        "id": "2282628b-fe4b-419e-9b90-c3bc692407b8",
+        "commands": [
+          {
+            "name": "Periodic Notes: Open daily note",
+            "type": "Obsidian",
+            "id": "da4e4106-adf4-44bf-8956-e603466045ff",
+            "commandId": "periodic-notes:open-daily-note"
+          },
+          {
+            "name": "Journals: Open today's note",
+            "type": "Obsidian",
+            "id": "ac4174c2-fa84-4ece-a13d-ffc2a639f6d9",
+            "commandId": "journals::open-today's-note"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbfd8404-1477-49a1-a0a3-b39c01bb0205",
+      "name": "Weekly Note",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Weekly Note",
+        "id": "cc6a03ef-d573-4f69-a97d-5046f241806d",
+        "commands": [
+          {
+            "name": "Periodic Notes: Open weekly note",
+            "type": "Obsidian",
+            "id": "1fdd89a7-4db4-48eb-b889-657d4bd10164",
+            "commandId": "periodic-notes:open-weekly-note"
+          },
+          {
+            "name": "Journals: Open weekly note",
+            "type": "Obsidian",
+            "id": "79a9aa92-1dba-4807-9e93-b39ada5bb4ba",
+            "commandId": "journals::open-weekly-note"
+          }
+        ]
+      }
+    },
+    {
+      "id": "58f111ff-dbfc-47d6-9148-86ad22e65128",
+      "name": "Monthly Note",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Monthly Note",
+        "id": "4e9f72db-a042-472f-bc6e-c3705ebbbe85",
+        "commands": [
+          {
+            "name": "Periodic Notes: Open monthly note",
+            "type": "Obsidian",
+            "id": "4e52ec03-f322-453b-9c2b-9e2f2cce3ee9",
+            "commandId": "periodic-notes:open-monthly-note"
+          },
+          {
+            "name": "Journals: Open monthly note",
+            "type": "Obsidian",
+            "id": "fd1bfd91-029f-45a1-be85-f7fed90dc0d2",
+            "commandId": "journals::open-monthly-note"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ee1f587f-6d26-42e2-a362-e68ba3e68a38",
+      "name": "Yearly Note",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Yearly Note",
+        "id": "cfd77d80-b8a6-4536-b4a9-8a1e712c02c9",
+        "commands": [
+          {
+            "name": "Periodic Notes: Open yearly note",
+            "type": "Obsidian",
+            "id": "ce777886-efa1-4f5f-8cbf-2b33ea3c2ec5",
+            "commandId": "periodic-notes:open-yearly-note"
+          },
+          {
+            "name": "Journals: Open yearly note",
+            "type": "Obsidian",
+            "id": "20cd25c3-5354-4c3c-b40e-e6ce061fc4d1",
+            "commandId": "journals::open-yearly-note"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6f086ff1-2abe-4222-b757-11b6632039c8",
+      "name": "Dream Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Dream Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Logbook/Dreams"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "9637227b-f22b-47b8-a5d8-d147ee999df1",
+      "name": "Dream Note (Encrypted",
+      "type": "Macro",
+      "command": false,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Dream Note (Encrypted",
+        "id": "f1ce2b5e-4dbb-4a0c-8d41-7887b523757e",
+        "commands": [
+          {
+            "name": "Dream Template",
+            "type": "NestedChoice",
+            "id": "214a78fb-3b64-4160-bd4d-3de28bd1276c",
+            "choice": {
+              "id": "8f344bf2-9e87-4f66-8606-bccf299072c8",
+              "name": "Dream Template",
+              "type": "Template",
+              "command": false,
+              "templatePath": "x/Templates/Dream Note Template.md",
+              "fileNameFormat": {
+                "enabled": false,
+                "format": ""
+              },
+              "folder": {
+                "enabled": true,
+                "folders": [
+                  "Calendar/Records/Dreams"
+                ],
+                "chooseWhenCreatingNote": false,
+                "createInSameFolderAsActiveFile": false,
+                "chooseFromSubfolders": true
+              },
+              "appendLink": false,
+              "openFile": true,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "source",
+                "focus": true
+              },
+              "fileExistsBehavior": {
+                "kind": "prompt"
+              }
+            }
+          },
+          {
+            "name": "Meld Encrypt: Convert to or from an Encrypted note",
+            "type": "Obsidian",
+            "id": "c1a888cd-0fc6-4715-9989-4edda4790ca2",
+            "commandId": "meld-encrypt:meld-encrypt-convert-to-or-from-encrypted-note"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b00f1fa0-5091-4c14-892e-64532ce39150",
+      "name": "Event Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Event Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Logbook/Events"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "705155d1-ac7f-4f05-8144-08ff6a59ef62",
+      "name": "Knowledge Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Knowledge Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Knowledge/Notes"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "7bfd5f32-f181-4e10-9878-2d89b4108603",
+      "name": "Source Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Source Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Knowledge/Sources"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "0f72057d-ca98-47a0-9a4b-65265566d778",
+      "name": "Question Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Question Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Knowledge/Questions"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "a783078c-6328-4af4-a858-5a785331570d",
+      "name": "Record Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Record Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Logbook/Records"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "a5f6be51-8848-4899-ae96-18e91fe8d07e",
+      "name": "Active Project Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Active Project Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Projects/Active"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "d201f0e7-2ef9-4afe-b164-7de7e473df02",
+      "name": "Area Project Note",
+      "type": "Template",
+      "command": false,
+      "templatePath": "System/Templates/Area Project Note Template.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "Projects/Areas"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "source",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "a83b9f08-ff1d-4512-868a-27e722c9758f",
+      "name": "Encrypt All",
+      "type": "Macro",
+      "command": false,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Encrypt All",
+        "id": "d10524f5-7e9b-436f-b43c-c93e278ec99b",
+        "commands": [
+          {
+            "name": "Meld Encrypt: Lock and Close all open encrypted notes",
+            "type": "Obsidian",
+            "id": "e83d9cfb-cc65-42c2-9221-aed5865c9cca",
+            "commandId": "meld-encrypt:meld-encrypt-close-and-forget"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d38b083d-4cdb-4390-adac-30c2393fb4d4",
+      "name": "Lint current file",
+      "type": "Macro",
+      "command": false,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Lint current file",
+        "id": "bbc02364-5ac0-40a6-b905-5d4b1b348623",
+        "commands": [
+          {
+            "name": "Toggle reading view",
+            "type": "Obsidian",
+            "id": "265bbbe6-0b25-4e2a-ba9b-c20a28a96701",
+            "commandId": "markdown:toggle-preview"
+          },
+          {
+            "name": "Wait",
+            "type": "Wait",
+            "id": "f0a43be1-ffde-4905-9995-c31ec01cd094",
+            "time": 10
+          },
+          {
+            "name": "Linter: Lint the current file unless ignored",
+            "type": "Obsidian",
+            "id": "4d5d7467-a1fb-46ff-a57d-1cf02de2b554",
+            "commandId": "obsidian-linter:lint-file-unless-ignored"
+          },
+          {
+            "name": "Toggle reading view",
+            "type": "Obsidian",
+            "id": "3f81891e-f06d-4f51-a755-5cb4e013e5a7",
+            "commandId": "markdown:toggle-preview"
+          },
+          {
+            "name": "Wait",
+            "type": "Wait",
+            "id": "9cef3907-0a56-4dda-916f-2ab0006bf8b1",
+            "time": 10
+          },
+          {
+            "name": "Linter: Lint the current file unless ignored",
+            "type": "Obsidian",
+            "id": "444bdf13-5199-46f7-8a0a-43befdb909f0",
+            "commandId": "obsidian-linter:lint-file-unless-ignored"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d21892d4-4cfd-44db-9137-3346ddd1fc9b",
+      "name": "Toggle properties view",
+      "type": "Macro",
+      "command": false,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Toggle properties view",
+        "id": "02646c34-4de7-474a-9711-6937866c2692",
+        "commands": [
+          {
+            "name": "Toggle fold properties in current file",
+            "type": "Obsidian",
+            "id": "441e0c59-9c82-461c-b3ed-f586989aab56",
+            "commandId": "editor:toggle-fold-properties"
+          }
+        ]
+      }
+    }
+  ],
+  "inputPrompt": "single-line",
+  "persistInputPromptDrafts": true,
+  "useSelectionAsCaptureValue": true,
+  "devMode": false,
+  "templateFolderPath": "99 - System/Templates",
+  "announceUpdates": "major",
+  "version": "2.12.3",
+  "globalVariables": {},
+  "onePageInputEnabled": true,
+  "disableOnlineFeatures": true,
+  "enableRibbonIcon": true,
+  "showCaptureNotification": true,
+  "showInputCancellationNotification": false,
+  "enableTemplatePropertyTypes": false,
+  "dateAliases": {
+    "t": "today",
+    "tm": "tomorrow",
+    "yd": "yesterday",
+    "nw": "next week",
+    "nm": "next month",
+    "ny": "next year",
+    "lw": "last week",
+    "lm": "last month",
+    "ly": "last year"
+  },
+  "ai": {
+    "defaultModel": "Ask me",
+    "defaultSystemPrompt": "As an AI assistant within Obsidian, your primary goal is to help users manage their ideas and knowledge more effectively. Format your responses using Markdown syntax. Please use the [[Obsidian]] link format. You can write aliases for the links by writing [[Obsidian|the alias after the pipe symbol]]. To use mathematical notation, use LaTeX syntax. LaTeX syntax for larger equations should be on separate lines, surrounded with double dollar signs ($$). You can also inline math expressions by wrapping it in $ symbols. For example, use $$w_{ij}^{\text{new}}:=w_{ij}^{\text{current}}+etacdotdelta_jcdot x_{ij}$$ on a separate line, but you can write \"($eta$ = learning rate, $delta_j$ = error term, $x_{ij}$ = input)\" inline.",
+    "promptTemplatesFolderPath": "",
+    "showAssistant": true,
+    "providers": [
+      {
+        "name": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gpt-3.5-turbo",
+            "maxTokens": 4096
+          },
+          {
+            "name": "gpt-3.5-turbo-16k",
+            "maxTokens": 16384
+          },
+          {
+            "name": "gpt-3.5-turbo-1106",
+            "maxTokens": 16385
+          },
+          {
+            "name": "gpt-4",
+            "maxTokens": 8192
+          },
+          {
+            "name": "gpt-4-32k",
+            "maxTokens": 32768
+          },
+          {
+            "name": "gpt-4-1106-preview",
+            "maxTokens": 128000
+          },
+          {
+            "name": "gpt-4-turbo",
+            "maxTokens": 128000
+          },
+          {
+            "name": "gpt-4o",
+            "maxTokens": 128000
+          },
+          {
+            "name": "gpt-4o-mini",
+            "maxTokens": 128000
+          }
+        ],
+        "autoSyncModels": false,
+        "modelSource": "modelsDev"
+      },
+      {
+        "name": "Gemini",
+        "endpoint": "https://generativelanguage.googleapis.com",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gemini-1.5-pro",
+            "maxTokens": 1000000
+          },
+          {
+            "name": "gemini-1.5-flash",
+            "maxTokens": 1000000
+          },
+          {
+            "name": "gemini-1.5-flash-8b",
+            "maxTokens": 1000000
+          }
+        ],
+        "autoSyncModels": false,
+        "modelSource": "modelsDev"
+      }
+    ]
+  },
+  "migrations": {
+    "migrateToMacroIDFromEmbeddedMacro": true,
+    "useQuickAddTemplateFolder": true,
+    "incrementFileNameSettingMoveToDefaultBehavior": true,
+    "mutualExclusionInsertAfterAndWriteToBottomOfFile": true,
+    "setVersionAfterUpdateModalRelease": true,
+    "addDefaultAIProviders": true,
+    "removeMacroIndirection": true,
+    "migrateFileOpeningSettings": true,
+    "backfillFileOpeningDefaults": true,
+    "setProviderModelDiscoveryMode": true,
+    "migrateProviderApiKeysToSecretStorage": true,
+    "consolidateFileExistsBehavior": true,
+    "repairTemplateFileExistsBehavior": true
+  },
+  "macros": []
+}
